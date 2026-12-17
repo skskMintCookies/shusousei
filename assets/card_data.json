@@ -1,0 +1,169 @@
+[
+  {
+    "id": "N_HIALC_WHISKY",
+    "card_name": "ウイスキー",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "HIALC",
+    "attr_name": "高アル"
+  },
+  {
+    "id": "N_HIALC_RUM",
+    "card_name": "ラム",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "HIALC",
+    "attr_name": "高アル"
+  },
+  {
+    "id": "C_HIALC_GIN",
+    "card_name": "ジン",
+    "card_type": "conditional",
+    "effect_id": "LAST_ORDER",
+    "effect_name": "ラストオーダー",
+    "attr_id": "HIALC",
+    "attr_name": "高アル"
+  },
+
+  {
+    "id": "N_LOALC_BEER",
+    "card_name": "ビール",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "LOALC",
+    "attr_name": "低アル"
+  },
+  {
+    "id": "N_LOALC_CHUHAI",
+    "card_name": "チューハイ",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "LOALC",
+    "attr_name": "低アル"
+  },
+  {
+    "id": "N_LOALC_LEMONADE",
+    "card_name": "レモネード",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "LOALC",
+    "attr_name": "低アル"
+  },
+
+  {
+    "id": "N_DRY_VODKA",
+    "card_name": "ウォッカ",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "DRY",
+    "attr_name": "辛口"
+  },
+  {
+    "id": "N_DRY_MARTINI",
+    "card_name": "ドライマティーニ",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "DRY",
+    "attr_name": "辛口"
+  },
+  {
+    "id": "C_DRY_HIGHBALL",
+    "card_name": "ハイボール",
+    "card_type": "conditional",
+    "effect_id": "DRY_SHIELD",
+    "effect_name": "ドライシールド",
+    "attr_id": "DRY",
+    "attr_name": "辛口"
+  },
+
+  {
+    "id": "N_SWEET_UMESHU",
+    "card_name": "梅酒",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "SWEET",
+    "attr_name": "甘口"
+  },
+  {
+    "id": "N_SWEET_PEACHSODA",
+    "card_name": "ピーチソーダ",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "SWEET",
+    "attr_name": "甘口"
+  },
+  {
+    "id": "N_SWEET_COFFEELIQUEURANDMILK",
+    "card_name": "コーヒーリキュールとミルク",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "SWEET",
+    "attr_name": "甘口"
+  },
+
+  {
+    "id": "N_SHARP_SPARKLING",
+    "card_name": "スパークリング",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "SHARP",
+    "attr_name": "キレ"
+  },
+  {
+    "id": "N_SHARP_DRYGINGER",
+    "card_name": "ドライジンジャー",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "SHARP",
+    "attr_name": "キレ"
+  },
+  {
+    "id": "C_SHARP_JUNMAISAKE",
+    "card_name": "辛口純米",
+    "card_type": "conditional",
+    "effect_id": "SPARK_CHAIN",
+    "effect_name": "スパークチェイン",
+    "attr_id": "SHARP",
+    "attr_name": "キレ"
+  },
+
+  {
+    "id": "N_AROMA_HERBS",
+    "card_name": "ハーブ",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "AROMA",
+    "attr_name": "香り"
+  },
+  {
+    "id": "N_AROMA_SMOKY",
+    "card_name": "スモーキー",
+    "card_type": "normal",
+    "effect_id": null,
+    "effect_name": null,
+    "attr_id": "AROMA",
+    "attr_name": "香り"
+  },
+  {
+    "id": "C_AROMA_YUZU",
+    "card_name": "ゆず",
+    "card_type": "conditional",
+    "effect_id": "BLIND_AROMA",
+    "effect_name": "ブラインドアロマ",
+    "attr_id": "AROMA",
+    "attr_name": "香り"
+  }
+]
