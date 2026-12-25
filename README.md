@@ -121,3 +121,13 @@ FlutterとDartで画面・通信・対戦処理を実装しています。ホス
 - [利用規約](assets/terms/terms_of_service.md)
 - [プライバシーポリシー](assets/terms/privacy_policy.md)
 - [Noto Sans JPのライセンス（SIL Open Font License）](assets/fonts/Noto_Sans_JP/OFL.txt)
+
+## ライセンス
+
+Copyright 2026 skskMintCookies. All rights reserved.
+
+本プロジェクト独自のソースコードその他の著作物について、ライセンスによる利用許諾を付与しません。適用法令または GitHub の利用規約により認められる場合を除き、これらの著作物の使用、複製、改変および再配布には著作権者の許諾が必要です。本 README の起動方法および遊び方の記載は、これらの著作物の利用許諾を付与するものではありません。
+
+本アプリの利用条件は、別途定める[利用規約](assets/terms/terms_of_service.md)に従います。
+
+第三者の著作物および依存ライブラリには、それぞれのライセンスが適用されます。
