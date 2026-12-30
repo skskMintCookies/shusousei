@@ -1,0 +1,28 @@
+# このファイルがあるディレクトリより上位の .editorconfig を検索しない。
+root = true
+
+[*]
+# 文字エンコーディングを UTF-8（BOM なし）にする。
+charset = utf-8
+# 改行コードを LF にする。
+end_of_line = lf
+# インデントにはタブ文字ではなくスペースを使用する。
+indent_style = space
+# インデント1段につき半角スペース2文字を使用する。
+indent_size = 2
+# 空ファイルを除き、保存時にファイル末尾を改行で終える。
+insert_final_newline = true
+# 保存時に各行末の空白文字を削除する。
+trim_trailing_whitespace = true
+
+[*.{kt,kts}]
+# インデント1段につき半角スペース4文字を使用する。
+indent_size = 4
+
+[*.md]
+# Markdown の行末スペースによる改行表現などを維持するため、行末の空白文字を削除しない。
+trim_trailing_whitespace = false
+
+[*.py]
+# インデント1段につき半角スペース4文字を使用する。
+indent_size = 4
